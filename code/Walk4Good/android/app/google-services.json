@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "525337474194",
+    "project_id": "walkforgood-45d31",
+    "storage_bucket": "walkforgood-45d31.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525337474194:android:745fee0848171f1958a24b",
+        "android_client_info": {
+          "package_name": "com.example.flutterappproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtNyk1U1A0Qj2SNELTu2eM1ztH30SKVrw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
